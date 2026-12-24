@@ -9,3 +9,5 @@ button.addEventListener("click", function () {
   message.textContent = greeting + "! Welcome to my website.";
   console.log("Button clicked at hour:", hour);
 });
+ 
+
